@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acı Netlik — Rahatlatmıyorum, düşündürüyorum.</title>
+  <meta name="description" content="Koray Mert'in felsefi içerik platformu. Teselli yok — gerçek var." />
+  <meta property="og:title" content="Acı Netlik" />
+  <meta property="og:description" content="Rahatlatmıyorum — düşündürüyorum." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Intro Overlay -->
+<div id="intro-overlay">
+  <div class="intro-logo">ACI&nbsp;NETLİK</div>
+</div>
+
+<!-- Mobile Nav -->
+<nav id="mobile-nav" aria-label="Mobil menü">
+  <a href="#" data-section="0">Giriş</a>
+  <a href="#" data-section="1">Manifesto</a>
+  <a href="#" data-section="2">Yazılar</a>
+  <a href="#" data-section="3">Yazarlar</a>
+  <a href="#" data-section="4">Hakkımda</a>
+  <a href="#" data-section="5">İletişim</a>
+</nav>
+
+<!-- Navbar -->
+<header id="navbar">
+  <div class="nav-logo">Acı Netlik</div>
+  <ul class="nav-links" role="navigation" aria-label="Ana menü">
+    <li><a href="#">Giriş</a></li>
+    <li><a href="#">Manifesto</a></li>
+    <li><a href="#">Yazılar</a></li>
+    <li><a href="#">Yazarlar</a></li>
+    <li><a href="#">Hakkımda</a></li>
+    <li><a href="#">İletişim</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger-btn" aria-label="Menüyü aç">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- Progress Bar -->
+<div id="progress-bar" aria-hidden="true">
+  <div class="progress-dot active"></div>
+  <div class="progress-dot"></div>
+  <div class="progress-dot"></div>
+  <div class="progress-dot"></div>
+  <div class="progress-dot"></div>
+  <div class="progress-dot"></div>
+</div>
+
+<!-- Sections Wrapper -->
+<div id="sections-wrapper">
+
+  <!-- S1: GİRİŞ -->
+  <section class="section" id="s-intro" aria-label="Giriş">
+    <canvas id="bg-canvas"></canvas>
+    <div class="authors-bg" aria-hidden="true">
+      <span>CAMUS</span>
+      <span>NIETZSCHE</span>
+      <span>SCHOPENHAUER</span>
+      <span>HAN</span>
+      <span>KAFKA</span>
+      <span>DOSTOEVSKI</span>
+      <span>BECKETT</span>
+      <span>SARTRE</span>
+    </div>
+    <div class="hero-content">
+      <div class="reveal hero-label">Felsefi İçerik Platformu</div>
+      <div class="reveal">
+        <span class="hero-title-aci">ACI</span>
+        <span class="hero-divider"></span>
+        <span class="hero-title-netlik">NETLİK</span>
+      </div>
+      <div class="reveal hero-tagline">Rahatlatmıyorum — düşündürüyorum.</div>
+      <div class="reveal hero-scroll-hint">↓ &nbsp; Kaydır</div>
+    </div>
+  </section>
+
+  <!-- S2: MANİFESTO -->
+  <section class="section" id="s-manifesto" aria-label="Manifesto">
+    <div class="manifesto-inner">
+      <div class="reveal manifesto-eyebrow">Manifesto</div>
+      <div class="reveal manifesto-line"></div>
+      <h1 class="reveal manifesto-title">Gerçek<br>Acı Verir.</h1>
+      <div class="reveal manifesto-subtitle">Teselli yok. Gerçek var.</div>
+      <p class="reveal manifesto-body">
+        Acı Netlik, felsefeyi akademik bir kaygıdan değil; varoluşsal bir zorunluluktan ele alır.
+        Schopenhauer'ın kötümserliği, Camus'nun isyanı, Nietzsche'nin dürüstlüğü, Han'ın
+        modernite eleştirisi — bunlar birer fikir değil; birer duruş. Bu platform o duruşu yaşatıyor.
+        Teselli sunmak için değil, düşünceyi kesmemek için.
+      </p>
+      <div class="reveal">
+        <button class="btn-primary" id="btn-manifesto">Manifestoyu Oku &nbsp;→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3: YAZILAR -->
+  <section class="section" id="s-articles" aria-label="Yazılar">
+    <div class="articles-inner">
+      <div class="reveal section-header">
+        <span class="section-eyebrow">Platform</span>
+        <h2 class="section-title">Yazılar</h2>
+      </div>
+      <div class="reveal filters" role="group" aria-label="Yazı filtreleri">
+        <button class="filter-btn active" data-filter="TÜMÜ">Tümü</button>
+        <button class="filter-btn" data-filter="DENEME">Deneme</button>
+        <button class="filter-btn" data-filter="ANALİZ">Analiz</button>
+        <button class="filter-btn" data-filter="ELEŞTİRİ">Eleştiri</button>
+        <button class="filter-btn" data-filter="BLOG">Blog</button>
+        <button class="filter-btn" data-filter="İNCELEME">İnceleme</button>
+      </div>
+      <div class="reveal articles-grid" id="articles-grid"></div>
+    </div>
+  </section>
+
+  <!-- S4: YAZARLAR -->
+  <section class="section" id="s-authors" aria-label="Yazarlar">
+    <div class="authors-inner">
+      <div class="reveal section-header">
+        <span class="section-eyebrow">Kütüphane</span>
+        <h2 class="section-title">Yazarlar</h2>
+        <span class="authors-count" id="authors-count"></span>
+      </div>
+      <div class="reveal authors-controls">
+        <div class="search-box">
+          <span class="search-icon">&#9906;</span>
+          <input type="text" id="author-search" placeholder="Yazar ara…" autocomplete="off" />
+        </div>
+        <div class="alpha-filters" id="alpha-filters">
+          <button class="alpha-btn active" data-letter="ALL">Tümü</button>
+          <button class="alpha-btn" data-letter="A">A</button>
+          <button class="alpha-btn" data-letter="B">B</button>
+          <button class="alpha-btn" data-letter="C">C</button>
+          <button class="alpha-btn" data-letter="D">D</button>
+          <button class="alpha-btn" data-letter="E">E</button>
+          <button class="alpha-btn" data-letter="F">F</button>
+          <button class="alpha-btn" data-letter="G">G</button>
+          <button class="alpha-btn" data-letter="H">H</button>
+          <button class="alpha-btn" data-letter="I">I</button>
+          <button class="alpha-btn" data-letter="J">J</button>
+          <button class="alpha-btn" data-letter="K">K</button>
+          <button class="alpha-btn" data-letter="L">L</button>
+          <button class="alpha-btn" data-letter="M">M</button>
+          <button class="alpha-btn" data-letter="N">N</button>
+          <button class="alpha-btn" data-letter="O">O</button>
+          <button class="alpha-btn" data-letter="P">P</button>
+          <button class="alpha-btn" data-letter="R">R</button>
+          <button class="alpha-btn" data-letter="S">S</button>
+          <button class="alpha-btn" data-letter="T">T</button>
+          <button class="alpha-btn" data-letter="V">V</button>
+          <button class="alpha-btn" data-letter="W">W</button>
+        </div>
+        <select class="type-select" id="author-type-filter" aria-label="Tür filtresi">
+          <option value="">Tüm Türler</option>
+          <option value="Roman">Roman</option>
+          <option value="Felsefe">Felsefe</option>
+          <option value="Şiir">Şiir</option>
+          <option value="Deneme">Deneme</option>
+          <option value="Eleştiri">Eleştiri</option>
+          <option value="Sosyoloji">Sosyoloji</option>
+          <option value="Psikoloji">Psikoloji</option>
+          <option value="Siyaset">Siyaset</option>
+        </select>
+      </div>
+      <div class="reveal authors-grid" id="authors-grid"></div>
+    </div>
+  </section>
+
+  <!-- S5: HAKKIMDA -->
+  <section class="section" id="s-about" aria-label="Hakkımda">
+    <div class="about-inner">
+      <div class="about-symbol reveal">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="60" cy="60" r="55" stroke="#c9a84c" stroke-width="0.6" stroke-opacity="0.5"/>
+          <circle cx="60" cy="60" r="38" stroke="#c9a84c" stroke-width="0.4" stroke-opacity="0.3"/>
+          <line x1="60" y1="5"   x2="60" y2="115" stroke="#c9a84c" stroke-width="0.4" stroke-opacity="0.25"/>
+          <line x1="5"  y1="60" x2="115" y2="60"  stroke="#c9a84c" stroke-width="0.4" stroke-opacity="0.25"/>
+          <line x1="21.7" y1="21.7" x2="98.3" y2="98.3" stroke="#c9a84c" stroke-width="0.3" stroke-opacity="0.2"/>
+          <line x1="98.3" y1="21.7" x2="21.7" y2="98.3" stroke="#c9a84c" stroke-width="0.3" stroke-opacity="0.2"/>
+          <circle cx="60" cy="60" r="4" fill="#c9a84c" fill-opacity="0.6"/>
+          <circle cx="60" cy="60" r="10" stroke="#c9a84c" stroke-width="0.5" stroke-opacity="0.4"/>
+          <path d="M60 22 L72 45 L98 49 L79 68 L83 94 L60 82 L37 94 L41 68 L22 49 L48 45 Z"
+                stroke="#c9a84c" stroke-width="0.5" stroke-opacity="0.18" fill="none"/>
+        </svg>
+      </div>
+      <div class="about-content">
+        <div class="reveal about-role">Yazar · Şair · Eleştirmen</div>
+        <h2 class="reveal about-name">Koray Mert</h2>
+        <div class="reveal about-title">Felsefi Yazar · Acı Netlik</div>
+        <div class="reveal about-divider"></div>
+        <p class="reveal about-bio">
+          Felsefe ve edebiyatın kesişiminde yazıyor. Absürd, varoluşçuluk ve kıta felsefesi başlıca
+          ilgi alanları. Teselli sunmak yerine soruyu daha keskin kılmayı seçiyor. Schopenhauer'ın
+          kötümserliğini, Camus'nun isyanını ve Han'ın modernite eleştirisini rehber alıyor.
+        </p>
+        <blockquote class="reveal about-quote">
+          "Düşünmek, huzur değil; cesaret ister."
+        </blockquote>
+        <div class="reveal about-socials">
+          <a href="https://x.com/Koray_Mertk" class="social-link" target="_blank" rel="noopener">X</a>
+          <a href="https://instagram.com/koray_mertk" class="social-link" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://acinetlik.substack.com" class="social-link" target="_blank" rel="noopener">Substack</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6: İLETİŞİM -->
+  <section class="section" id="s-contact" aria-label="İletişim">
+    <div class="contact-inner">
+      <div class="reveal section-header" style="margin-bottom:1.4rem;">
+        <span class="section-eyebrow">Bağlantı</span>
+        <h2 class="section-title">İletişim</h2>
+      </div>
+      <div class="reveal contact-grid">
+        <a class="contact-card clickable" href="https://acinetlik.substack.com" target="_blank" rel="noopener">
+          <div class="contact-card-icon">✉</div>
+          <div class="contact-card-platform">Substack</div>
+          <div class="contact-card-handle">acinetlik.substack.com</div>
+          <div class="contact-card-desc">Yazılar, denemeler ve haftanın fikri. Bülten.</div>
+        </a>
+        <a class="contact-card clickable" href="https://instagram.com/koray_mertk" target="_blank" rel="noopener">
+          <div class="contact-card-icon">◎</div>
+          <div class="contact-card-platform">Instagram</div>
+          <div class="contact-card-handle">@koray_mertk</div>
+          <div class="contact-card-desc">Kısa fikirler, alıntılar ve felsefi kesitler.</div>
+        </a>
+        <a class="contact-card clickable" href="https://x.com/Koray_Mertk" target="_blank" rel="noopener">
+          <div class="contact-card-icon">✕</div>
+          <div class="contact-card-platform">X (Twitter)</div>
+          <div class="contact-card-handle">@Koray_Mertk</div>
+          <div class="contact-card-desc">Anlık düşünceler, eleştiriler, tartışmalar.</div>
+        </a>
+        <a class="contact-card clickable" href="mailto:iletisim@acinetlik.com">
+          <div class="contact-card-icon">@</div>
+          <div class="contact-card-platform">E-posta</div>
+          <div class="contact-card-handle">iletisim@acinetlik.com</div>
+          <div class="contact-card-desc">İş birlikleri ve özel sorular için.</div>
+        </a>
+      </div>
+      <div class="reveal substack-form">
+        <input type="email" placeholder="E-posta adresiniz…" aria-label="E-posta adresi" />
+        <button type="button">Abone Ol</button>
+      </div>
+      <div class="reveal contact-footer">
+        © 2024 Acı Netlik · Koray Mert · Tüm hakları saklıdır
+      </div>
+    </div>
+  </section>
+
+</div><!-- /sections-wrapper -->
+
+<!-- Modal -->
+<div id="modal-overlay" role="dialog" aria-modal="true" aria-label="İçerik modalı">
+  <div class="modal-box"></div>
+</div>
+
+<script src="js/authors.js"></script>
+<script src="js/articles.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

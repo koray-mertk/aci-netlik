@@ -1,0 +1,41 @@
+{
+  "one_cikanlar": [
+    {
+      "slug": "ilk-yazi",
+      "dosya": "ilk-yazi.md",
+      "govde": "Bu site, kelimelerin doğruluğuna inanan biri tarafından yazılıyor.",
+      "baslik": "Acı Netlik Nedir?",
+      "kategori": "Felsefe",
+      "tarih": "2025-11-14",
+      "ozet": "Gerçekle yüzleşmek her zaman acı verir. Ama bu acı, netliğin bedelidir.",
+      "okuma_suresi": 5,
+      "durum": "yayinda",
+      "one_cikan": true,
+      "etiketler": [
+        "felsefe",
+        "netlik"
+      ]
+    }
+  ],
+  "son_yazilar_strip": [
+    {
+      "baslik": "Acı Netlik Nedir?",
+      "kategori": "Felsefe"
+    }
+  ],
+  "one_cikan_aliinti": {
+    "slug": "manifesto",
+    "dosya": "manifesto.md",
+    "govde": "",
+    "metin": "Gerçeği söylemek her zaman bir cesaret gerektirir. Ama asıl cesaret, onu güzel söylememektir.",
+    "kaynak": "Acı Netlik Manifestosu",
+    "kategori": "Felsefe",
+    "durum": "yayinda",
+    "one_cikan": true
+  },
+  "istatistikler": {
+    "toplam_yazi": 1,
+    "kitap_incelemesi": 0,
+    "analiz": 0
+  }
+}
